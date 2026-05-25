@@ -1,7 +1,6 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { ArrowRight, Play } from "lucide-react";
-import { cn } from "../utils";
 
 export default function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
